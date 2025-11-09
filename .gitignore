@@ -1,0 +1,8 @@
+server
+client
+*.o
+*.out
+*.exe
+*.log
+.bin
+.vscode
